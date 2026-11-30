@@ -47,7 +47,7 @@ x install nerdctl
 
 ## 流行度
 
-- **Star**: 10,498 · **Fork**: 853 · **开放 issue**: 1,481 · **贡献者**: 277
+- **Star**: 10,499 · **Fork**: 853 · **开放 issue**: 1,481 · **贡献者**: 277
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install nerdctl
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 38 | 9 | 6 | 8 | 40 |
-| last60d | 2026-09-30 | 2 | 86 | 13 | 14 | 12 | 101 |
-| 90d | 2026-08-31 | 4 | 139 | 14 | 23 | 15 | 188 |
-| last180d | 2026-06-02 | 9 | 308 | 16 | 52 | 20 | 377 |
-| 360d | 2025-12-04 | 14 | 525 | 26 | 82 | 33 | 630 |
-| last720d | 2024-12-09 | 28 | 1069 | 41 | 245 | 106 | 2435 |
+| 30d | 2026-10-31 | 0 | 36 | 9 | 5 | 8 | 40 |
+| last60d | 2026-10-01 | 2 | 86 | 13 | 14 | 12 | 101 |
+| 90d | 2026-09-01 | 4 | 138 | 13 | 22 | 14 | 188 |
+| last180d | 2026-06-03 | 9 | 305 | 16 | 52 | 20 | 377 |
+| 360d | 2025-12-05 | 14 | 523 | 26 | 82 | 33 | 630 |
+| last720d | 2024-12-10 | 28 | 1064 | 41 | 244 | 106 | 2431 |
 
 ## Release 资产
 
@@ -83,6 +83,19 @@ x install nerdctl
 | [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.2/SHA256SUMS) | 1.2 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.2/SHA256SUMS.asc) | 699 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/nerdctl) 上共有 **107** 个发行版报告此项目。**16** 个 ✅ 已是最新上游版本，**61** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.4.2` | ✅ latest |
+| Homebrew | `2.4.2` | ✅ latest |
+| Nix unstable | `2.4.2` | ✅ latest |
+| Void | `2.3.3` | ⚠️ outdated |
+| Alpine edge | `2.3.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.4.2` | ✅ latest |
+
 ## 改进这些数据
 
 nerdctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `nerdctl` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -92,4 +105,4 @@ nerdctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T09:04:09Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:08:58Z._
