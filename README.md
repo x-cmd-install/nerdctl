@@ -41,47 +41,60 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.4.2` (2026-10-30)
+- **Latest**: `v2.4.3` (2026-12-04)
 - **Last commit**: 2026-12-03
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 10,503 · **Forks**: 851 · **Open issues**: 1,482 · **Contributors**: 278
+- **Stars**: 10,503 · **Forks**: 853 · **Open issues**: 1,484 · **Contributors**: 278
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 3091 · **Open PRs**: 57 · **Closed issues**: 1185 · **Open issues**: 297 · **Commits**: 6967
+- **Releases**: 101 · **Merged PRs**: 3092 · **Open PRs**: 61 · **Closed issues**: 1186 · **Open issues**: 298 · **Commits**: 6967
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 35 | 4 | 4 | 7 | 56 |
-| last60d | 2026-10-05 | 1 | 85 | 10 | 15 | 11 | 117 |
-| 90d | 2026-09-05 | 4 | 136 | 10 | 21 | 14 | 204 |
-| last180d | 2026-06-07 | 9 | 310 | 13 | 53 | 20 | 393 |
-| 360d | 2025-12-09 | 14 | 523 | 23 | 83 | 33 | 646 |
-| last720d | 2024-12-14 | 27 | 1065 | 37 | 242 | 106 | 2428 |
+| 30d | 2026-11-05 | 1 | 34 | 7 | 5 | 7 | 56 |
+| last60d | 2026-10-06 | 2 | 86 | 13 | 16 | 12 | 117 |
+| 90d | 2026-09-06 | 5 | 137 | 14 | 22 | 15 | 204 |
+| last180d | 2026-06-08 | 10 | 307 | 17 | 54 | 21 | 393 |
+| 360d | 2025-12-10 | 15 | 524 | 27 | 83 | 34 | 646 |
+| last720d | 2024-12-15 | 28 | 1065 | 41 | 243 | 107 | 2427 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nerdctl-2.4.2-freebsd-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-freebsd-amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
-| [nerdctl-2.4.2-go-mod-vendor.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-go-mod-vendor.tar.gz) | 7.5 MiB | `native/unknown` |
-| [nerdctl-2.4.2-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-amd64.tar.gz) | 11.7 MiB | `native/linux/x64` |
-| [nerdctl-2.4.2-linux-arm-v7.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-arm-v7.tar.gz) | 10.9 MiB | `native/linux/arm` |
-| [nerdctl-2.4.2-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-arm64.tar.gz) | 10.4 MiB | `native/linux/arm64` |
-| [nerdctl-2.4.2-linux-loong64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-loong64.tar.gz) | 11.0 MiB | `native/unknown` |
-| [nerdctl-2.4.2-linux-ppc64le.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-ppc64le.tar.gz) | 10.5 MiB | `native/unknown` |
-| [nerdctl-2.4.2-linux-riscv64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-riscv64.tar.gz) | 10.9 MiB | `native/linux/riscv64` |
-| [nerdctl-2.4.2-linux-s390x.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-s390x.tar.gz) | 11.4 MiB | `native/unknown` |
-| [nerdctl-2.4.2-windows-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-windows-amd64.tar.gz) | 10.8 MiB | `native/win/x64` |
-| [nerdctl-full-2.4.2-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-full-2.4.2-linux-amd64.tar.gz) | 283.9 MiB | `native/linux/x64` |
-| [nerdctl-full-2.4.2-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-full-2.4.2-linux-arm64.tar.gz) | 258.0 MiB | `native/linux/arm64` |
-| [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.2/SHA256SUMS) | 1.2 KiB | `other` |
-| [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.2/SHA256SUMS.asc) | 699 B | `other` |
+| [nerdctl-2.4.3-freebsd-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-freebsd-amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
+| [nerdctl-2.4.3-go-mod-vendor.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-go-mod-vendor.tar.gz) | 7.5 MiB | `native/unknown` |
+| [nerdctl-2.4.3-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-amd64.tar.gz) | 11.7 MiB | `native/linux/x64` |
+| [nerdctl-2.4.3-linux-arm-v7.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm-v7.tar.gz) | 11.0 MiB | `native/linux/arm` |
+| [nerdctl-2.4.3-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm64.tar.gz) | 10.5 MiB | `native/linux/arm64` |
+| [nerdctl-2.4.3-linux-loong64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-loong64.tar.gz) | 11.1 MiB | `native/unknown` |
+| [nerdctl-2.4.3-linux-ppc64le.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-ppc64le.tar.gz) | 10.5 MiB | `native/unknown` |
+| [nerdctl-2.4.3-linux-riscv64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-riscv64.tar.gz) | 10.9 MiB | `native/linux/riscv64` |
+| [nerdctl-2.4.3-linux-s390x.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-s390x.tar.gz) | 11.4 MiB | `native/unknown` |
+| [nerdctl-2.4.3-windows-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-windows-amd64.tar.gz) | 10.8 MiB | `native/win/x64` |
+| [nerdctl-full-2.4.3-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-full-2.4.3-linux-amd64.tar.gz) | 307.4 MiB | `native/linux/x64` |
+| [nerdctl-full-2.4.3-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-full-2.4.3-linux-arm64.tar.gz) | 278.8 MiB | `native/linux/arm64` |
+| [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.3/SHA256SUMS) | 1.2 KiB | `other` |
+| [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.3/SHA256SUMS.asc) | 699 B | `other` |
+
+## Distribution status
+
+Reported by **102** distros on [repology.org](https://repology.org/project/nerdctl). **3** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.4.2` | ⚠️ outdated |
+| Homebrew | `2.4.3` | ✅ latest |
+| Nix unstable | `2.4.2` | ⚠️ outdated |
+| Void | `2.3.3` | ⚠️ outdated |
+| Alpine edge | `2.3.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.4.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -92,4 +105,4 @@ Install metadata for nerdctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:32:50Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:31:28Z._

@@ -41,47 +41,60 @@ x install nerdctl
 
 ## 发布
 
-- **最新版本**: `v2.4.2` (2026-10-30)
+- **最新版本**: `v2.4.3` (2026-12-04)
 - **最近提交**: 2026-12-03
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 10,503 · **Fork**: 851 · **开放 issue**: 1,482 · **贡献者**: 278
+- **Star**: 10,503 · **Fork**: 853 · **开放 issue**: 1,484 · **贡献者**: 278
 
 ## 累计统计
 
-- **发布数**: 100 · **已合并 PR**: 3091 · **开放 PR**: 57 · **已关闭 issue**: 1185 · **开放 issue**: 297 · **提交数**: 6967
+- **发布数**: 101 · **已合并 PR**: 3092 · **开放 PR**: 61 · **已关闭 issue**: 1186 · **开放 issue**: 298 · **提交数**: 6967
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 35 | 4 | 4 | 7 | 56 |
-| last60d | 2026-10-05 | 1 | 85 | 10 | 15 | 11 | 117 |
-| 90d | 2026-09-05 | 4 | 136 | 10 | 21 | 14 | 204 |
-| last180d | 2026-06-07 | 9 | 310 | 13 | 53 | 20 | 393 |
-| 360d | 2025-12-09 | 14 | 523 | 23 | 83 | 33 | 646 |
-| last720d | 2024-12-14 | 27 | 1065 | 37 | 242 | 106 | 2428 |
+| 30d | 2026-11-05 | 1 | 34 | 7 | 5 | 7 | 56 |
+| last60d | 2026-10-06 | 2 | 86 | 13 | 16 | 12 | 117 |
+| 90d | 2026-09-06 | 5 | 137 | 14 | 22 | 15 | 204 |
+| last180d | 2026-06-08 | 10 | 307 | 17 | 54 | 21 | 393 |
+| 360d | 2025-12-10 | 15 | 524 | 27 | 83 | 34 | 646 |
+| last720d | 2024-12-15 | 28 | 1065 | 41 | 243 | 107 | 2427 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [nerdctl-2.4.2-freebsd-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-freebsd-amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
-| [nerdctl-2.4.2-go-mod-vendor.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-go-mod-vendor.tar.gz) | 7.5 MiB | `native/unknown` |
-| [nerdctl-2.4.2-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-amd64.tar.gz) | 11.7 MiB | `native/linux/x64` |
-| [nerdctl-2.4.2-linux-arm-v7.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-arm-v7.tar.gz) | 10.9 MiB | `native/linux/arm` |
-| [nerdctl-2.4.2-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-arm64.tar.gz) | 10.4 MiB | `native/linux/arm64` |
-| [nerdctl-2.4.2-linux-loong64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-loong64.tar.gz) | 11.0 MiB | `native/unknown` |
-| [nerdctl-2.4.2-linux-ppc64le.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-ppc64le.tar.gz) | 10.5 MiB | `native/unknown` |
-| [nerdctl-2.4.2-linux-riscv64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-riscv64.tar.gz) | 10.9 MiB | `native/linux/riscv64` |
-| [nerdctl-2.4.2-linux-s390x.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-s390x.tar.gz) | 11.4 MiB | `native/unknown` |
-| [nerdctl-2.4.2-windows-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-windows-amd64.tar.gz) | 10.8 MiB | `native/win/x64` |
-| [nerdctl-full-2.4.2-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-full-2.4.2-linux-amd64.tar.gz) | 283.9 MiB | `native/linux/x64` |
-| [nerdctl-full-2.4.2-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-full-2.4.2-linux-arm64.tar.gz) | 258.0 MiB | `native/linux/arm64` |
-| [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.2/SHA256SUMS) | 1.2 KiB | `other` |
-| [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.2/SHA256SUMS.asc) | 699 B | `other` |
+| [nerdctl-2.4.3-freebsd-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-freebsd-amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
+| [nerdctl-2.4.3-go-mod-vendor.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-go-mod-vendor.tar.gz) | 7.5 MiB | `native/unknown` |
+| [nerdctl-2.4.3-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-amd64.tar.gz) | 11.7 MiB | `native/linux/x64` |
+| [nerdctl-2.4.3-linux-arm-v7.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm-v7.tar.gz) | 11.0 MiB | `native/linux/arm` |
+| [nerdctl-2.4.3-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm64.tar.gz) | 10.5 MiB | `native/linux/arm64` |
+| [nerdctl-2.4.3-linux-loong64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-loong64.tar.gz) | 11.1 MiB | `native/unknown` |
+| [nerdctl-2.4.3-linux-ppc64le.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-ppc64le.tar.gz) | 10.5 MiB | `native/unknown` |
+| [nerdctl-2.4.3-linux-riscv64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-riscv64.tar.gz) | 10.9 MiB | `native/linux/riscv64` |
+| [nerdctl-2.4.3-linux-s390x.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-s390x.tar.gz) | 11.4 MiB | `native/unknown` |
+| [nerdctl-2.4.3-windows-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-windows-amd64.tar.gz) | 10.8 MiB | `native/win/x64` |
+| [nerdctl-full-2.4.3-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-full-2.4.3-linux-amd64.tar.gz) | 307.4 MiB | `native/linux/x64` |
+| [nerdctl-full-2.4.3-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-full-2.4.3-linux-arm64.tar.gz) | 278.8 MiB | `native/linux/arm64` |
+| [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.3/SHA256SUMS) | 1.2 KiB | `other` |
+| [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.3/SHA256SUMS.asc) | 699 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/nerdctl) 上共有 **102** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**69** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.4.2` | ⚠️ outdated |
+| Homebrew | `2.4.3` | ✅ latest |
+| Nix unstable | `2.4.2` | ⚠️ outdated |
+| Void | `2.3.3` | ⚠️ outdated |
+| Alpine edge | `2.3.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.4.2` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -92,4 +105,4 @@ nerdctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T03:32:51Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:31:30Z._
