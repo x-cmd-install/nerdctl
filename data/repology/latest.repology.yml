@@ -1,39 +1,6 @@
 - repo: amazon_2
   srcname: nerdctl
   visiblename: nerdctl
-  version: 2.1.5
-  origversion: 2.1.5-1.amzn2.0.1
-  status: legacy
-  summary: nerdctl is a Docker-compatible CLI for containerd.
-  licenses:
-    - Apache 2.0 License
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: nerdctl
-  visiblename: nerdctl
-  version: 2.1.5
-  origversion: 2.1.5-1.amzn2.0.2
-  status: legacy
-  summary: nerdctl is a Docker-compatible CLI for containerd.
-  licenses:
-    - Apache 2.0 License
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: nerdctl
-  visiblename: nerdctl
-  version: 2.1.5
-  origversion: 2.1.5-1.amzn2.0.3
-  status: legacy
-  summary: nerdctl is a Docker-compatible CLI for containerd.
-  licenses:
-    - Apache 2.0 License
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: nerdctl
-  visiblename: nerdctl
   version: 2.2.1
   origversion: 2.2.1-1.amzn2.0.1
   status: legacy
@@ -123,6 +90,17 @@
   srcname: nerdctl
   visiblename: nerdctl
   version: 2.3.5
+  origversion: 2.3.5-1.amzn2.0.2
+  status: outdated
+  summary: nerdctl is a Docker-compatible CLI for containerd.
+  licenses:
+    - Apache 2.0 License
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: nerdctl
+  visiblename: nerdctl
+  version: 2.3.5
   origversion: 2.3.5-1.amzn2.0.3
   status: outdated
   summary: nerdctl is a Docker-compatible CLI for containerd.
@@ -144,6 +122,74 @@
 - repo: amazon_2
   srcname: nerdctl
   visiblename: nerdctl
+  version: 2.0.2
+  origversion: 2.0.2-1.amzn2.0.1
+  status: legacy
+  summary: nerdctl is a Docker-compatible CLI for containerd.
+  licenses:
+    - Apache 2.0 License
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: nerdctl
+  visiblename: nerdctl
+  version: 2.0.3
+  origversion: 2.0.3-1.amzn2.0.1
+  status: legacy
+  summary: nerdctl is a Docker-compatible CLI for containerd.
+  licenses:
+    - Apache 2.0 License
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: nerdctl
+  visiblename: nerdctl
+  version: 2.0.4
+  origversion: 2.0.4-1.amzn2.0.1
+  status: legacy
+  summary: nerdctl is a Docker-compatible CLI for containerd.
+  licenses:
+    - Apache 2.0 License
+  categories:
+    - Unspecified
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nerdctl
+  binname: nerdctl-doc
+  visiblename: nerdctl-doc
+  version: 2.0.5
+  origversion: 2.0.5-r1
+  status: outdated
+  summary: Docker-compatible CLI for containerd (documentation)
+  maintainers:
+    - folliekazetani@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: amazon_2
+  srcname: nerdctl
+  visiblename: nerdctl
+  version: 2.0.5
+  origversion: 2.0.5-1.amzn2.0.1
+  status: legacy
+  summary: nerdctl is a Docker-compatible CLI for containerd.
+  licenses:
+    - Apache 2.0 License
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: nerdctl
+  visiblename: nerdctl
+  version: 2.1.2
+  origversion: 2.1.2-1.amzn2.0.1
+  status: legacy
+  summary: nerdctl is a Docker-compatible CLI for containerd.
+  licenses:
+    - Apache 2.0 License
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: nerdctl
+  visiblename: nerdctl
   version: 2.1.3
   origversion: 2.1.3-1.amzn2.0.1
   status: legacy
@@ -152,69 +198,28 @@
     - Apache 2.0 License
   categories:
     - Unspecified
-- repo: alpine_3_17
+- repo: amazon_2
+  srcname: nerdctl
+  visiblename: nerdctl
+  version: 2.1.5
+  origversion: 2.1.5-1.amzn2.0.1
+  status: legacy
+  summary: nerdctl is a Docker-compatible CLI for containerd.
+  licenses:
+    - Apache 2.0 License
+  categories:
+    - Unspecified
+- repo: alpine_3_21
   subrepo: community
   srcname: nerdctl
   binname: nerdctl-fish-completion
   visiblename: nerdctl-fish-completion
-  version: 1.0.0
-  origversion: 1.0.0-r5
+  version: 2.0.5
+  origversion: 2.0.5-r1
   status: outdated
   summary: Fish completions for nerdctl
   maintainers:
-    - alice@ayaya.dev
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: nerdctl
-  binname: nerdctl-zsh-completion
-  visiblename: nerdctl-zsh-completion
-  version: 1.0.0
-  origversion: 1.0.0-r5
-  status: outdated
-  summary: Zsh completions for nerdctl
-  maintainers:
-    - alice@ayaya.dev
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: nerdctl
-  binname: nerdctl-bash-completion
-  visiblename: nerdctl-bash-completion
-  version: 1.0.0
-  origversion: 1.0.0-r5
-  status: outdated
-  summary: Bash completions for nerdctl
-  maintainers:
-    - alice@ayaya.dev
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: nerdctl
-  binname: nerdctl
-  visiblename: nerdctl
-  version: 1.0.0
-  origversion: 1.0.0-r5
-  status: outdated
-  summary: Docker-compatible CLI for containerd
-  maintainers:
-    - alice@ayaya.dev
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: nerdctl
-  binname: nerdctl-doc
-  visiblename: nerdctl-doc
-  version: 1.0.0
-  origversion: 1.0.0-r5
-  status: outdated
-  summary: Docker-compatible CLI for containerd (documentation)
-  maintainers:
-    - alice@ayaya.dev
+    - folliekazetani@protonmail.com
   licenses:
     - Apache-2.0
 - repo: alpine_3_18
@@ -269,6 +274,17 @@
     - alice@ayaya.dev
   licenses:
     - Apache-2.0
+- repo: amazon_2
+  srcname: nerdctl
+  visiblename: nerdctl
+  version: 2.1.5
+  origversion: 2.1.5-1.amzn2.0.2
+  status: legacy
+  summary: nerdctl is a Docker-compatible CLI for containerd.
+  licenses:
+    - Apache 2.0 License
+  categories:
+    - Unspecified
 - repo: alpine_3_18
   subrepo: community
   srcname: nerdctl
@@ -399,6 +415,17 @@
     - folliekazetani@protonmail.com
   licenses:
     - Apache-2.0
+- repo: amazon_2
+  srcname: nerdctl
+  visiblename: nerdctl
+  version: 2.1.5
+  origversion: 2.1.5-1.amzn2.0.3
+  status: legacy
+  summary: nerdctl is a Docker-compatible CLI for containerd.
+  licenses:
+    - Apache 2.0 License
+  categories:
+    - Unspecified
 - repo: alpine_3_20
   subrepo: community
   srcname: nerdctl
@@ -434,32 +461,6 @@
   origversion: 2.0.5-r1
   status: outdated
   summary: Bash completions for nerdctl
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nerdctl
-  binname: nerdctl-doc
-  visiblename: nerdctl-doc
-  version: 2.0.5
-  origversion: 2.0.5-r1
-  status: outdated
-  summary: Docker-compatible CLI for containerd (documentation)
-  maintainers:
-    - folliekazetani@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nerdctl
-  binname: nerdctl-fish-completion
-  visiblename: nerdctl-fish-completion
-  version: 2.0.5
-  origversion: 2.0.5-r1
-  status: outdated
-  summary: Fish completions for nerdctl
   maintainers:
     - folliekazetani@protonmail.com
   licenses:
@@ -762,8 +763,8 @@
     - nerdctl-debuginfo
     - nerdctl-rootless
   visiblename: nerdctl
-  version: 2.4.2
-  origversion: 2.4.2-alt1
+  version: 2.4.3
+  origversion: 2.4.3-alt1
   status: newest
   summary: contaiNERD CTL - Docker-compatible CLI for containerd
   maintainers:
@@ -849,72 +850,6 @@
     - Apache 2.0 License
   categories:
     - Unspecified
-- repo: amazon_2
-  srcname: nerdctl
-  visiblename: nerdctl
-  version: 2.0.2
-  origversion: 2.0.2-1.amzn2.0.1
-  status: legacy
-  summary: nerdctl is a Docker-compatible CLI for containerd.
-  licenses:
-    - Apache 2.0 License
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: nerdctl
-  visiblename: nerdctl
-  version: 2.0.3
-  origversion: 2.0.3-1.amzn2.0.1
-  status: legacy
-  summary: nerdctl is a Docker-compatible CLI for containerd.
-  licenses:
-    - Apache 2.0 License
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: nerdctl
-  visiblename: nerdctl
-  version: 2.0.4
-  origversion: 2.0.4-1.amzn2.0.1
-  status: legacy
-  summary: nerdctl is a Docker-compatible CLI for containerd.
-  licenses:
-    - Apache 2.0 License
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: nerdctl
-  visiblename: nerdctl
-  version: 2.0.5
-  origversion: 2.0.5-1.amzn2.0.1
-  status: legacy
-  summary: nerdctl is a Docker-compatible CLI for containerd.
-  licenses:
-    - Apache 2.0 License
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: nerdctl
-  visiblename: nerdctl
-  version: 2.1.2
-  origversion: 2.1.2-1.amzn2.0.1
-  status: legacy
-  summary: nerdctl is a Docker-compatible CLI for containerd.
-  licenses:
-    - Apache 2.0 License
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: nerdctl
-  visiblename: nerdctl
-  version: 2.3.5
-  origversion: 2.3.5-1.amzn2.0.2
-  status: outdated
-  summary: nerdctl is a Docker-compatible CLI for containerd.
-  licenses:
-    - Apache 2.0 License
-  categories:
-    - Unspecified
 - repo: aosc
   srcname: app-containers/nerdctl
   binname: nerdctl
@@ -934,7 +869,7 @@
   visiblename: nerdctl
   version: 2.4.2
   origversion: 2.4.2-1
-  status: newest
+  status: outdated
   summary: Docker-compatible CLI for containerd
   licenses:
     - Apache-2.0
@@ -957,7 +892,7 @@
   visiblename: nerdctl
   version: 2.4.2
   origversion: 2.4.2-r0
-  status: newest
+  status: outdated
   summary: Containerd CLI
   licenses:
     - Apache-2.0
@@ -968,7 +903,7 @@
   visiblename: nerdctl-bashcomp
   version: 2.4.2
   origversion: 2.4.2-r0
-  status: newest
+  status: outdated
   summary: Containerd CLI (bash completions)
   licenses:
     - Apache-2.0
@@ -979,7 +914,7 @@
   visiblename: nerdctl-fishcomp
   version: 2.4.2
   origversion: 2.4.2-r0
-  status: newest
+  status: outdated
   summary: Containerd CLI (fish completions)
   licenses:
     - Apache-2.0
@@ -990,7 +925,7 @@
   visiblename: nerdctl-zshcomp
   version: 2.4.2
   origversion: 2.4.2-r0
-  status: newest
+  status: outdated
   summary: Containerd CLI (zsh completions)
   licenses:
     - Apache-2.0
@@ -1000,7 +935,7 @@
   visiblename: sysutils/nerdctl
   version: 2.4.2
   origversion: 2.4.2_1
-  status: newest
+  status: outdated
   summary: Docker-compatible CLI for containerd
   maintainers:
     - laurent@freebsd.org
@@ -1060,7 +995,7 @@
 - repo: homebrew
   srcname: nerdctl
   visiblename: nerdctl
-  version: 2.4.2
+  version: 2.4.3
   origversion: null
   status: newest
   summary: ContaiNERD CTL - Docker-compatible CLI for containerd
@@ -1163,7 +1098,7 @@
   visiblename: nerdctl
   version: 2.4.2
   origversion: 2.4.2-1
-  status: newest
+  status: outdated
   summary: Docker-compatible CLI for containerd
   licenses:
     - Apache-2.0
@@ -1174,7 +1109,7 @@
   visiblename: nerdctl
   version: 2.4.2
   origversion: 2.4.2-1
-  status: newest
+  status: outdated
   summary: Docker-compatible CLI for containerd
   licenses:
     - Apache-2.0
@@ -1185,7 +1120,7 @@
   visiblename: nerdctl
   version: 2.4.2
   origversion: 2.4.2-1
-  status: newest
+  status: outdated
   summary: Docker-compatible CLI for containerd
   licenses:
     - Apache-2.0
@@ -1250,12 +1185,25 @@
     - prinn.dev@pm.me
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: nerdctl
+  visiblename: nerdctl
+  version: 2.4.2
+  origversion: null
+  status: outdated
+  summary: Docker-compatible CLI for containerd
+  maintainers:
+    - developerguyn@gmail.com
+    - hello+nixpkgs@j-k.io
+    - prinn.dev@pm.me
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: nerdctl
   visiblename: nerdctl
   version: 2.4.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Docker-compatible CLI for containerd
   maintainers:
     - developerguyn@gmail.com
@@ -1273,7 +1221,7 @@
   visiblename: nerdctl
   version: 2.4.2
   origversion: 2.4.2-1.1
-  status: newest
+  status: outdated
   summary: Docker-compatible CLI for containerd
   licenses:
     - Apache-2.0
@@ -1291,22 +1239,11 @@
     - lu_zero@gentoo.org
   categories:
     - utils
-- repo: parabola
-  subrepo: extra
-  srcname: nerdctl
-  binname: nerdctl
-  visiblename: nerdctl
-  version: 2.4.2
-  origversion: 2.4.2-1
-  status: newest
-  summary: Docker-compatible CLI for containerd
-  licenses:
-    - Apache-2.0
 - repo: scoop
   subrepo: main
   binname: nerdctl
   visiblename: nerdctl
-  version: 2.4.2
+  version: 2.4.3
   origversion: null
   status: newest
   licenses:
@@ -1316,7 +1253,7 @@
   visiblename: system/nerdctl
   version: 2.4.2
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - slackbuilds@dscp.org
   categories:
