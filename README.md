@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,503 · **Forks**: 853 · **Open issues**: 1,484 · **Contributors**: 278
+- **Stars**: 10,504 · **Forks**: 853 · **Open issues**: 1,484 · **Contributors**: 278
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 34 | 7 | 5 | 7 | 56 |
-| last60d | 2026-10-06 | 2 | 86 | 13 | 16 | 12 | 117 |
-| 90d | 2026-09-06 | 5 | 137 | 14 | 22 | 15 | 204 |
-| last180d | 2026-06-08 | 10 | 307 | 17 | 54 | 21 | 393 |
-| 360d | 2025-12-10 | 15 | 524 | 27 | 83 | 34 | 646 |
-| last720d | 2024-12-15 | 28 | 1065 | 41 | 243 | 107 | 2427 |
+| 30d | 2026-11-06 | 1 | 33 | 6 | 5 | 7 | 50 |
+| last60d | 2026-10-07 | 2 | 86 | 13 | 16 | 12 | 107 |
+| 90d | 2026-09-07 | 5 | 133 | 14 | 22 | 15 | 167 |
+| last180d | 2026-06-09 | 10 | 306 | 17 | 54 | 21 | 380 |
+| 360d | 2025-12-11 | 15 | 522 | 27 | 83 | 34 | 637 |
+| last720d | 2024-12-16 | 28 | 1059 | 41 | 242 | 106 | 2427 |
 
 ## Release assets
 
@@ -83,19 +83,6 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.3/SHA256SUMS) | 1.2 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.3/SHA256SUMS.asc) | 699 B | `other` |
 
-## Distribution status
-
-Reported by **102** distros on [repology.org](https://repology.org/project/nerdctl). **3** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.4.2` | ⚠️ outdated |
-| Homebrew | `2.4.3` | ✅ latest |
-| Nix unstable | `2.4.2` | ⚠️ outdated |
-| Void | `2.3.3` | ⚠️ outdated |
-| Alpine edge | `2.3.5` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.4.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for nerdctl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nerdctl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +92,4 @@ Install metadata for nerdctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:31:28Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:15:15Z._
