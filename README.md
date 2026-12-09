@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.4.3` (2026-12-04)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 10,506 · **Forks**: 855 · **Open issues**: 1,484 · **Contributors**: 278
+- **Stars**: 10,505 · **Forks**: 857 · **Open issues**: 1,484 · **Contributors**: 278
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 3095 · **Open PRs**: 62 · **Closed issues**: 1186 · **Open issues**: 298 · **Commits**: 6973
+- **Releases**: 101 · **Merged PRs**: 3096 · **Open PRs**: 61 · **Closed issues**: 1186 · **Open issues**: 298 · **Commits**: 6975
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 34 | 7 | 4 | 6 | 53 |
-| last60d | 2026-10-09 | 2 | 83 | 14 | 16 | 12 | 110 |
-| 90d | 2026-09-09 | 5 | 129 | 15 | 22 | 15 | 170 |
-| last180d | 2026-06-11 | 10 | 307 | 18 | 53 | 21 | 383 |
-| 360d | 2025-12-13 | 15 | 520 | 28 | 82 | 34 | 640 |
-| last720d | 2024-12-18 | 28 | 1056 | 42 | 241 | 106 | 2422 |
+| 30d | 2026-11-09 | 1 | 33 | 6 | 4 | 6 | 54 |
+| last60d | 2026-10-10 | 2 | 84 | 13 | 16 | 11 | 111 |
+| 90d | 2026-09-10 | 5 | 127 | 14 | 21 | 14 | 171 |
+| last180d | 2026-06-12 | 10 | 308 | 17 | 53 | 21 | 384 |
+| 360d | 2025-12-14 | 15 | 521 | 27 | 82 | 34 | 641 |
+| last720d | 2024-12-19 | 28 | 1054 | 41 | 241 | 106 | 2420 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for nerdctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:31:35Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:37:14Z._
