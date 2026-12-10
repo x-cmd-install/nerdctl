@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 3096 · **Open PRs**: 61 · **Closed issues**: 1186 · **Open issues**: 298 · **Commits**: 6975
+- **Releases**: 101 · **Merged PRs**: 3096 · **Open PRs**: 64 · **Closed issues**: 1186 · **Open issues**: 298 · **Commits**: 6975
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 33 | 6 | 4 | 6 | 54 |
-| last60d | 2026-10-10 | 2 | 84 | 13 | 16 | 11 | 111 |
-| 90d | 2026-09-10 | 5 | 127 | 14 | 21 | 14 | 171 |
-| last180d | 2026-06-12 | 10 | 308 | 17 | 53 | 21 | 384 |
-| 360d | 2025-12-14 | 15 | 521 | 27 | 82 | 34 | 641 |
-| last720d | 2024-12-19 | 28 | 1054 | 41 | 241 | 106 | 2420 |
+| 30d | 2026-11-10 | 1 | 33 | 9 | 4 | 5 | 54 |
+| last60d | 2026-10-11 | 2 | 84 | 16 | 16 | 11 | 111 |
+| 90d | 2026-09-11 | 5 | 124 | 17 | 21 | 14 | 171 |
+| last180d | 2026-06-13 | 10 | 307 | 20 | 52 | 21 | 384 |
+| 360d | 2025-12-15 | 15 | 520 | 30 | 82 | 34 | 641 |
+| last720d | 2024-12-20 | 28 | 1054 | 44 | 239 | 105 | 2416 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for nerdctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:37:14Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:09:58Z._
