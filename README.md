@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.4.3` (2026-12-04)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-13
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 10,507 · **Forks**: 855 · **Open issues**: 1,486 · **Contributors**: 277
+- **Stars**: 10,508 · **Forks**: 855 · **Open issues**: 1,486 · **Contributors**: 278
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 3096 · **Open PRs**: 66 · **Closed issues**: 1186 · **Open issues**: 300 · **Commits**: 6975
+- **Releases**: 101 · **Merged PRs**: 3098 · **Open PRs**: 66 · **Closed issues**: 1187 · **Open issues**: 299 · **Commits**: 6982
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 30 | 11 | 4 | 7 | 54 |
-| last60d | 2026-10-13 | 2 | 82 | 18 | 16 | 13 | 111 |
-| 90d | 2026-09-13 | 5 | 123 | 19 | 21 | 16 | 171 |
-| last180d | 2026-06-15 | 10 | 304 | 22 | 52 | 23 | 384 |
-| 360d | 2025-12-17 | 15 | 520 | 32 | 82 | 36 | 641 |
-| last720d | 2024-12-22 | 28 | 1054 | 46 | 239 | 107 | 2411 |
+| 30d | 2026-11-13 | 1 | 32 | 11 | 3 | 7 | 47 |
+| last60d | 2026-10-14 | 2 | 82 | 18 | 17 | 12 | 101 |
+| 90d | 2026-09-14 | 5 | 124 | 19 | 21 | 15 | 151 |
+| last180d | 2026-06-16 | 9 | 306 | 22 | 52 | 22 | 366 |
+| 360d | 2025-12-18 | 15 | 517 | 32 | 83 | 35 | 623 |
+| last720d | 2024-12-23 | 28 | 1055 | 46 | 240 | 104 | 2418 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for nerdctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:37:43Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:10:36Z._
