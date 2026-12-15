@@ -41,47 +41,47 @@ x install nerdctl
 
 ## 发布
 
-- **最新版本**: `v2.4.3` (2026-12-04)
-- **最近提交**: 2026-12-14
+- **最新版本**: `v2.4.4` (2026-12-15)
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 10,508 · **Fork**: 855 · **开放 issue**: 1,486 · **贡献者**: 280
+- **Star**: 10,510 · **Fork**: 854 · **开放 issue**: 1,486 · **贡献者**: 280
 
 ## 累计统计
 
-- **发布数**: 101 · **已合并 PR**: 3109 · **开放 PR**: 59 · **已关闭 issue**: 1189 · **开放 issue**: 297 · **提交数**: 7004
+- **发布数**: 102 · **已合并 PR**: 3112 · **开放 PR**: 58 · **已关闭 issue**: 1190 · **开放 issue**: 296 · **提交数**: 7006
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 41 | 7 | 5 | 5 | 56 |
-| last60d | 2026-10-15 | 2 | 90 | 13 | 19 | 10 | 111 |
-| 90d | 2026-09-15 | 5 | 134 | 14 | 23 | 13 | 161 |
-| last180d | 2026-06-17 | 9 | 316 | 16 | 54 | 20 | 377 |
-| 360d | 2025-12-19 | 15 | 524 | 26 | 84 | 32 | 634 |
-| last720d | 2024-12-24 | 28 | 1066 | 40 | 242 | 102 | 2440 |
+| 30d | 2026-11-15 | 2 | 42 | 6 | 4 | 4 | 57 |
+| last60d | 2026-10-16 | 3 | 87 | 11 | 20 | 9 | 112 |
+| 90d | 2026-09-16 | 6 | 135 | 13 | 24 | 12 | 162 |
+| last180d | 2026-06-18 | 10 | 314 | 15 | 55 | 19 | 378 |
+| 360d | 2025-12-20 | 16 | 526 | 25 | 85 | 31 | 635 |
+| last720d | 2024-12-25 | 29 | 1069 | 39 | 243 | 101 | 2437 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [nerdctl-2.4.3-freebsd-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-freebsd-amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
-| [nerdctl-2.4.3-go-mod-vendor.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-go-mod-vendor.tar.gz) | 7.5 MiB | `native/unknown` |
-| [nerdctl-2.4.3-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-amd64.tar.gz) | 11.7 MiB | `native/linux/x64` |
-| [nerdctl-2.4.3-linux-arm-v7.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm-v7.tar.gz) | 11.0 MiB | `native/linux/arm` |
-| [nerdctl-2.4.3-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm64.tar.gz) | 10.5 MiB | `native/linux/arm64` |
-| [nerdctl-2.4.3-linux-loong64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-loong64.tar.gz) | 11.1 MiB | `native/unknown` |
-| [nerdctl-2.4.3-linux-ppc64le.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-ppc64le.tar.gz) | 10.5 MiB | `native/unknown` |
-| [nerdctl-2.4.3-linux-riscv64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-riscv64.tar.gz) | 10.9 MiB | `native/linux/riscv64` |
-| [nerdctl-2.4.3-linux-s390x.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-s390x.tar.gz) | 11.4 MiB | `native/unknown` |
-| [nerdctl-2.4.3-windows-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-windows-amd64.tar.gz) | 10.8 MiB | `native/win/x64` |
-| [nerdctl-full-2.4.3-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-full-2.4.3-linux-amd64.tar.gz) | 307.4 MiB | `native/linux/x64` |
-| [nerdctl-full-2.4.3-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-full-2.4.3-linux-arm64.tar.gz) | 278.8 MiB | `native/linux/arm64` |
-| [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.3/SHA256SUMS) | 1.2 KiB | `other` |
-| [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.3/SHA256SUMS.asc) | 699 B | `other` |
+| [nerdctl-2.4.4-freebsd-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-freebsd-amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
+| [nerdctl-2.4.4-go-mod-vendor.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-go-mod-vendor.tar.gz) | 7.5 MiB | `native/unknown` |
+| [nerdctl-2.4.4-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-amd64.tar.gz) | 11.7 MiB | `native/linux/x64` |
+| [nerdctl-2.4.4-linux-arm-v7.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-arm-v7.tar.gz) | 11.0 MiB | `native/linux/arm` |
+| [nerdctl-2.4.4-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-arm64.tar.gz) | 10.5 MiB | `native/linux/arm64` |
+| [nerdctl-2.4.4-linux-loong64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-loong64.tar.gz) | 11.1 MiB | `native/unknown` |
+| [nerdctl-2.4.4-linux-ppc64le.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-ppc64le.tar.gz) | 10.5 MiB | `native/unknown` |
+| [nerdctl-2.4.4-linux-riscv64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-riscv64.tar.gz) | 10.9 MiB | `native/linux/riscv64` |
+| [nerdctl-2.4.4-linux-s390x.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-s390x.tar.gz) | 11.4 MiB | `native/unknown` |
+| [nerdctl-2.4.4-windows-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-windows-amd64.tar.gz) | 10.8 MiB | `native/win/x64` |
+| [nerdctl-full-2.4.4-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-full-2.4.4-linux-amd64.tar.gz) | 307.6 MiB | `native/linux/x64` |
+| [nerdctl-full-2.4.4-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-full-2.4.4-linux-arm64.tar.gz) | 278.9 MiB | `native/linux/arm64` |
+| [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.4/SHA256SUMS) | 1.2 KiB | `other` |
+| [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.4/SHA256SUMS.asc) | 699 B | `other` |
 
 ## 改进这些数据
 
@@ -92,4 +92,4 @@ nerdctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:29:19Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:42:40Z._
