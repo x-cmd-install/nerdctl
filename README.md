@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,511 · **Forks**: 853 · **Open issues**: 1,485 · **Contributors**: 280
+- **Stars**: 10,512 · **Forks**: 854 · **Open issues**: 1,485 · **Contributors**: 280
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 35 | 8 | 4 | 3 | 57 |
-| last60d | 2026-10-20 | 3 | 82 | 13 | 18 | 9 | 112 |
-| 90d | 2026-09-20 | 5 | 122 | 15 | 23 | 12 | 162 |
-| last180d | 2026-06-22 | 9 | 296 | 17 | 53 | 17 | 378 |
-| 360d | 2025-12-24 | 15 | 522 | 27 | 85 | 31 | 635 |
-| last720d | 2024-12-29 | 29 | 1067 | 41 | 242 | 101 | 2436 |
+| 30d | 2026-11-20 | 2 | 34 | 8 | 4 | 3 | 57 |
+| last60d | 2026-10-21 | 3 | 82 | 13 | 16 | 9 | 112 |
+| 90d | 2026-09-21 | 4 | 120 | 15 | 23 | 12 | 162 |
+| last180d | 2026-06-23 | 9 | 292 | 17 | 53 | 17 | 378 |
+| 360d | 2025-12-25 | 15 | 521 | 27 | 85 | 31 | 635 |
+| last720d | 2024-12-30 | 29 | 1067 | 41 | 242 | 101 | 2433 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for nerdctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:00:46Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:42:44Z._
