@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.4.4` (2026-12-15)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-21
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 10,512 · **Forks**: 854 · **Open issues**: 1,485 · **Contributors**: 280
+- **Stars**: 10,513 · **Forks**: 855 · **Open issues**: 1,485 · **Contributors**: 280
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 3112 · **Open PRs**: 60 · **Closed issues**: 1189 · **Open issues**: 296 · **Commits**: 7006
+- **Releases**: 102 · **Merged PRs**: 3113 · **Open PRs**: 60 · **Closed issues**: 1189 · **Open issues**: 296 · **Commits**: 7008
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 34 | 8 | 4 | 3 | 57 |
-| last60d | 2026-10-21 | 3 | 82 | 13 | 16 | 9 | 112 |
-| 90d | 2026-09-21 | 4 | 120 | 15 | 23 | 12 | 162 |
-| last180d | 2026-06-23 | 9 | 292 | 17 | 53 | 17 | 378 |
-| 360d | 2025-12-25 | 15 | 521 | 27 | 85 | 31 | 635 |
-| last720d | 2024-12-30 | 29 | 1067 | 41 | 242 | 101 | 2433 |
+| 30d | 2026-11-21 | 2 | 35 | 8 | 4 | 3 | 36 |
+| last60d | 2026-10-22 | 3 | 81 | 13 | 15 | 9 | 106 |
+| 90d | 2026-09-22 | 4 | 121 | 15 | 23 | 11 | 159 |
+| last180d | 2026-06-24 | 9 | 290 | 17 | 49 | 17 | 360 |
+| 360d | 2025-12-26 | 15 | 521 | 27 | 85 | 31 | 635 |
+| last720d | 2024-12-31 | 29 | 1068 | 41 | 242 | 101 | 2435 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for nerdctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:42:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:23:11Z._
