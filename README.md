@@ -14,11 +14,11 @@ x install nerdctl
 
 ## Code insight
 
-Total: **106,606** lines of code across **884** files in the top 5 languages.
+Total: **106,639** lines of code across **884** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 102,209 | 20,949 | 15,144 | 845 |
+| Go | 102,242 | 20,950 | 15,144 | 845 |
 | Sh | 2,392 | 798 | 560 | 26 |
 | Yaml | 1,220 | 55 | 108 | 9 |
 | Makefile | 389 | 116 | 89 | 2 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.4.4` (2026-12-15)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 10,513 · **Forks**: 855 · **Open issues**: 1,485 · **Contributors**: 280
+- **Stars**: 10,516 · **Forks**: 856 · **Open issues**: 1,485 · **Contributors**: 281
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 3113 · **Open PRs**: 61 · **Closed issues**: 1189 · **Open issues**: 296 · **Commits**: 7008
+- **Releases**: 102 · **Merged PRs**: 3115 · **Open PRs**: 61 · **Closed issues**: 1189 · **Open issues**: 296 · **Commits**: 7012
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 35 | 9 | 4 | 3 | 36 |
-| last60d | 2026-10-23 | 3 | 80 | 14 | 15 | 9 | 106 |
-| 90d | 2026-09-23 | 4 | 120 | 16 | 23 | 11 | 159 |
-| last180d | 2026-06-25 | 9 | 287 | 18 | 49 | 17 | 360 |
-| 360d | 2025-12-27 | 15 | 521 | 28 | 85 | 31 | 635 |
-| last720d | 2025-01-01 | 29 | 1068 | 42 | 242 | 101 | 2435 |
+| 30d | 2026-11-23 | 2 | 36 | 9 | 4 | 3 | 38 |
+| last60d | 2026-10-24 | 3 | 82 | 14 | 14 | 9 | 108 |
+| 90d | 2026-09-24 | 4 | 122 | 16 | 23 | 11 | 161 |
+| last180d | 2026-06-26 | 9 | 284 | 18 | 48 | 17 | 362 |
+| 360d | 2025-12-28 | 15 | 523 | 28 | 84 | 31 | 637 |
+| last720d | 2025-01-02 | 29 | 1070 | 42 | 242 | 101 | 2439 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for nerdctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:23:30Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:58:46Z._
