@@ -14,11 +14,11 @@ x install nerdctl
 
 ## 代码洞察
 
-合计: **106,639** 行代码（覆盖前 5 种语言、共 **884** 个文件）。
+合计: **106,909** 行代码（覆盖前 5 种语言、共 **886** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 102,242 | 20,950 | 15,144 | 845 |
+| Go | 102,512 | 21,005 | 15,177 | 847 |
 | Sh | 2,392 | 798 | 560 | 26 |
 | Yaml | 1,220 | 55 | 108 | 9 |
 | Makefile | 389 | 116 | 89 | 2 |
@@ -41,47 +41,47 @@ x install nerdctl
 
 ## 发布
 
-- **最新版本**: `v2.4.4` (2026-12-15)
-- **最近提交**: 2026-12-22
+- **最新版本**: `v2.4.5` (2026-12-23)
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 10,516 · **Fork**: 856 · **开放 issue**: 1,485 · **贡献者**: 281
+- **Star**: 10,517 · **Fork**: 855 · **开放 issue**: 1,486 · **贡献者**: 282
 
 ## 累计统计
 
-- **发布数**: 102 · **已合并 PR**: 3115 · **开放 PR**: 61 · **已关闭 issue**: 1189 · **开放 issue**: 296 · **提交数**: 7012
+- **发布数**: 103 · **已合并 PR**: 3118 · **开放 PR**: 61 · **已关闭 issue**: 1190 · **开放 issue**: 296 · **提交数**: 7020
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 36 | 9 | 4 | 3 | 38 |
-| last60d | 2026-10-24 | 3 | 82 | 14 | 14 | 9 | 108 |
-| 90d | 2026-09-24 | 4 | 122 | 16 | 23 | 11 | 161 |
-| last180d | 2026-06-26 | 9 | 284 | 18 | 48 | 17 | 362 |
-| 360d | 2025-12-28 | 15 | 523 | 28 | 84 | 31 | 637 |
-| last720d | 2025-01-02 | 29 | 1070 | 42 | 242 | 101 | 2439 |
+| 30d | 2026-11-24 | 3 | 36 | 9 | 5 | 3 | 44 |
+| last60d | 2026-10-25 | 4 | 85 | 14 | 15 | 9 | 114 |
+| 90d | 2026-09-25 | 5 | 122 | 16 | 24 | 11 | 167 |
+| last180d | 2026-06-27 | 10 | 286 | 18 | 49 | 17 | 368 |
+| 360d | 2025-12-29 | 16 | 526 | 28 | 85 | 31 | 643 |
+| last720d | 2025-01-03 | 30 | 1072 | 42 | 243 | 101 | 2446 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [nerdctl-2.4.4-freebsd-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-freebsd-amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
-| [nerdctl-2.4.4-go-mod-vendor.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-go-mod-vendor.tar.gz) | 7.5 MiB | `native/unknown` |
-| [nerdctl-2.4.4-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-amd64.tar.gz) | 11.7 MiB | `native/linux/x64` |
-| [nerdctl-2.4.4-linux-arm-v7.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-arm-v7.tar.gz) | 11.0 MiB | `native/linux/arm` |
-| [nerdctl-2.4.4-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-arm64.tar.gz) | 10.5 MiB | `native/linux/arm64` |
-| [nerdctl-2.4.4-linux-loong64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-loong64.tar.gz) | 11.1 MiB | `native/unknown` |
-| [nerdctl-2.4.4-linux-ppc64le.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-ppc64le.tar.gz) | 10.5 MiB | `native/unknown` |
-| [nerdctl-2.4.4-linux-riscv64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-riscv64.tar.gz) | 10.9 MiB | `native/linux/riscv64` |
-| [nerdctl-2.4.4-linux-s390x.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-s390x.tar.gz) | 11.4 MiB | `native/unknown` |
-| [nerdctl-2.4.4-windows-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-windows-amd64.tar.gz) | 10.8 MiB | `native/win/x64` |
-| [nerdctl-full-2.4.4-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-full-2.4.4-linux-amd64.tar.gz) | 307.6 MiB | `native/linux/x64` |
-| [nerdctl-full-2.4.4-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-full-2.4.4-linux-arm64.tar.gz) | 278.9 MiB | `native/linux/arm64` |
-| [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.4/SHA256SUMS) | 1.2 KiB | `other` |
-| [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.4/SHA256SUMS.asc) | 699 B | `other` |
+| [nerdctl-2.4.5-freebsd-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-freebsd-amd64.tar.gz) | 10.7 MiB | `native/linux/x64` |
+| [nerdctl-2.4.5-go-mod-vendor.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-go-mod-vendor.tar.gz) | 7.5 MiB | `native/unknown` |
+| [nerdctl-2.4.5-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-amd64.tar.gz) | 11.8 MiB | `native/linux/x64` |
+| [nerdctl-2.4.5-linux-arm-v7.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-arm-v7.tar.gz) | 11.1 MiB | `native/linux/arm` |
+| [nerdctl-2.4.5-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-arm64.tar.gz) | 10.5 MiB | `native/linux/arm64` |
+| [nerdctl-2.4.5-linux-loong64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-loong64.tar.gz) | 11.2 MiB | `native/unknown` |
+| [nerdctl-2.4.5-linux-ppc64le.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-ppc64le.tar.gz) | 10.6 MiB | `native/unknown` |
+| [nerdctl-2.4.5-linux-riscv64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-riscv64.tar.gz) | 11.0 MiB | `native/linux/riscv64` |
+| [nerdctl-2.4.5-linux-s390x.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-s390x.tar.gz) | 11.5 MiB | `native/unknown` |
+| [nerdctl-2.4.5-windows-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-windows-amd64.tar.gz) | 10.9 MiB | `native/win/x64` |
+| [nerdctl-full-2.4.5-linux-amd64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-full-2.4.5-linux-amd64.tar.gz) | 307.9 MiB | `native/linux/x64` |
+| [nerdctl-full-2.4.5-linux-arm64.tar.gz](https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-full-2.4.5-linux-arm64.tar.gz) | 279.2 MiB | `native/linux/arm64` |
+| [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.5/SHA256SUMS) | 1.2 KiB | `other` |
+| [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.5/SHA256SUMS.asc) | 699 B | `other` |
 
 ## 改进这些数据
 
@@ -92,4 +92,4 @@ nerdctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:58:47Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:00:18Z._
