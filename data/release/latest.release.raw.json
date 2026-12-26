@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 11169755,
       "digest": "sha256:b56e3f1d750c796f1f43830fe802eb24f5e7e2bafdd9504b1db5b477bfcc21ed",
-      "download_count": 8,
+      "download_count": 12,
       "created_at": "2026-12-23T14:21:49Z",
       "updated_at": "2026-12-23T14:21:50Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-freebsd-amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7873630,
       "digest": "sha256:1fa3e27a5a0004d4a3ce162af80b9e86ba12560c956270904fba5a53097ee954",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-23T14:21:49Z",
       "updated_at": "2026-12-23T14:21:50Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-go-mod-vendor.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 12333112,
       "digest": "sha256:95ca9df6e7f87f0ead6408a4394078bc15df10ac3c7dee694ff09fd36a8ea343",
-      "download_count": 1366,
+      "download_count": 2151,
       "created_at": "2026-12-23T14:21:49Z",
       "updated_at": "2026-12-23T14:21:50Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11590051,
       "digest": "sha256:615a2b80611041af45c48957fa77591f977f99bd6ed220e761d5848f7a41826f",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-23T14:21:49Z",
       "updated_at": "2026-12-23T14:21:50Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-arm-v7.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 11052818,
       "digest": "sha256:7810d7067bf5d237872b6023a6da9541d21fc054a4910a478b216bab849c0a43",
-      "download_count": 599,
+      "download_count": 1007,
       "created_at": "2026-12-23T14:21:50Z",
       "updated_at": "2026-12-23T14:21:51Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 11697392,
       "digest": "sha256:07a0e3ee6271c7252b7ae2cb5cdac0cea015ce8b35e1a9eb4216a9540cdedc54",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-23T14:21:50Z",
       "updated_at": "2026-12-23T14:21:53Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-loong64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 11141203,
       "digest": "sha256:4af4ef82cad7e068e23b49d83896edb683ad0060f343406cce7ce5f577f2ec0a",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-23T14:21:50Z",
       "updated_at": "2026-12-23T14:21:52Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-ppc64le.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 11505335,
       "digest": "sha256:4c7bf9c36a202a33ad5ef1cedcda8f9148f2fc33cb5cb40ccd20e3a7ef35f8c7",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-23T14:21:50Z",
       "updated_at": "2026-12-23T14:21:54Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-riscv64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 12045174,
       "digest": "sha256:eb13f3feba7b8ca219d591345ce2cc8211f700020b5faa9c841d99694d63714d",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-23T14:21:50Z",
       "updated_at": "2026-12-23T14:21:52Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-s390x.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 11458348,
       "digest": "sha256:3707555855f5c7608f300ed4e34f24e3e3da923e4d6650424dbfa81c3a940cc4",
-      "download_count": 109,
+      "download_count": 166,
       "created_at": "2026-12-23T14:21:51Z",
       "updated_at": "2026-12-23T14:21:52Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-windows-amd64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 322864753,
       "digest": "sha256:b1469806059d46646877fe02981a943d41a35c99cf87d1fc18966ac893bcf9b1",
-      "download_count": 961,
+      "download_count": 1848,
       "created_at": "2026-12-23T14:21:52Z",
       "updated_at": "2026-12-23T14:22:06Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-full-2.4.5-linux-amd64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 292794249,
       "digest": "sha256:e2636e401c24b35f5bd918bc233c5a018717c2531f72e4b323f8fe79ffae715e",
-      "download_count": 344,
+      "download_count": 917,
       "created_at": "2026-12-23T14:21:52Z",
       "updated_at": "2026-12-23T14:22:04Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-full-2.4.5-linux-arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1211,
       "digest": "sha256:0c2b7e4c1961b19346d8b34f894f7634395d04b099c26d83542646823589c7cf",
-      "download_count": 230,
+      "download_count": 344,
       "created_at": "2026-12-23T14:21:49Z",
       "updated_at": "2026-12-23T14:21:49Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/SHA256SUMS"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 699,
       "digest": "sha256:cf4a79fd7bef9b29f0e3172a68e105c171fbb75ca024fe7d6edcd256eb22308b",
-      "download_count": 11,
+      "download_count": 16,
       "created_at": "2026-12-23T15:36:20Z",
       "updated_at": "2026-12-23T15:36:21Z",
       "browser_download_url": "https://github.com/containerd/nerdctl/releases/download/v2.4.5/SHA256SUMS.asc"
