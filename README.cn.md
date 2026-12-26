@@ -47,22 +47,22 @@ x install nerdctl
 
 ## 流行度
 
-- **Star**: 10,516 · **Fork**: 857 · **开放 issue**: 1,486 · **贡献者**: 282
+- **Star**: 10,518 · **Fork**: 857 · **开放 issue**: 1,486 · **贡献者**: 282
 
 ## 累计统计
 
-- **发布数**: 103 · **已合并 PR**: 3118 · **开放 PR**: 63 · **已关闭 issue**: 1190 · **开放 issue**: 296 · **提交数**: 7020
+- **发布数**: 103 · **已合并 PR**: 3118 · **开放 PR**: 62 · **已关闭 issue**: 1190 · **开放 issue**: 296 · **提交数**: 7020
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 33 | 11 | 5 | 3 | 44 |
-| last60d | 2026-10-26 | 4 | 82 | 16 | 15 | 9 | 114 |
-| 90d | 2026-09-26 | 5 | 122 | 18 | 24 | 11 | 167 |
-| last180d | 2026-06-28 | 10 | 285 | 20 | 49 | 17 | 368 |
-| 360d | 2025-12-30 | 16 | 526 | 30 | 85 | 31 | 643 |
-| last720d | 2025-01-04 | 30 | 1072 | 44 | 243 | 101 | 2445 |
+| 30d | 2026-11-26 | 3 | 29 | 10 | 5 | 3 | 44 |
+| last60d | 2026-10-27 | 4 | 81 | 15 | 14 | 8 | 114 |
+| 90d | 2026-09-27 | 5 | 122 | 17 | 24 | 11 | 167 |
+| last180d | 2026-06-29 | 10 | 281 | 19 | 49 | 17 | 368 |
+| 360d | 2025-12-31 | 16 | 526 | 29 | 85 | 31 | 643 |
+| last720d | 2025-01-05 | 30 | 1072 | 43 | 243 | 101 | 2445 |
 
 ## Release 资产
 
@@ -83,6 +83,19 @@ x install nerdctl
 | [SHA256SUMS](https://github.com/containerd/nerdctl/releases/download/v2.4.5/SHA256SUMS) | 1.2 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/containerd/nerdctl/releases/download/v2.4.5/SHA256SUMS.asc) | 699 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/nerdctl) 上共有 **109** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**72** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.4.5` | ✅ latest |
+| Homebrew | `2.4.5` | ✅ latest |
+| Nix unstable | `2.4.4` | ⚠️ outdated |
+| Void | `2.3.3` | ⚠️ outdated |
+| Alpine edge | `2.3.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.4.2` | ⚠️ outdated |
+
 ## 改进这些数据
 
 nerdctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `nerdctl` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -92,4 +105,4 @@ nerdctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T07:04:49Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:45:41Z._
